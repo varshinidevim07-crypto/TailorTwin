@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M48,48m-44,0a44,44 0,1 1,88 0a44,44 0,1 1,-88 0" />
+    <path
+        android:strokeColor="#D97706"
+        android:strokeWidth="2.5"
+        android:pathData="M48,48m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+    <!-- Measuring Tape Arc / Ribbon -->
+    <path
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,68 C36,78 60,78 72,68 C76,64 78,56 74,50 C70,44 58,46 48,48 C38,50 26,52 22,46 C18,40 20,32 24,28" />
+    <!-- Tailor Twin Needles / Scissors Stylized -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,22 L53,38 L43,38 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M48,38 L48,64" />
+    <!-- Twin Diamond Crown -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M48,16 L53,24 L48,28 L43,24 Z" />
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M34,34 L38,40 L34,44 L30,40 Z" />
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M62,34 L66,40 L62,44 L58,40 Z" />
+</vector>

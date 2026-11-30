@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">TailorTwin</string>
+    <string name="app_tagline">AI-Powered Custom Tailoring Experience</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- General Actions -->
+    <string name="login">Log In</string>
+    <string name="register">Register</string>
+    <string name="logout">Log Out</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+    <string name="continue_text">Continue</string>
+    <string name="loading">Loading, please wait…</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_welcome">Welcome to TailorTwin</string>
+    <string name="splash_subtext">Crafting Perfection with Intelligent Measurements</string>
+
+    <!-- Authentication -->
+    <string name="auth_login_title">Welcome Back</string>
+    <string name="auth_login_subtitle">Sign in to access your tailored workspace</string>
+    <string name="auth_register_title">Create Account</string>
+    <string name="auth_register_subtitle">Join TailorTwin for bespoke tailoring precision</string>
+    <string name="auth_email_hint">Email Address</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_confirm_password_hint">Confirm Password</string>
+    <string name="auth_full_name_hint">Full Name</string>
+    <string name="auth_phone_hint">Phone Number (10 digits)</string>
+    <string name="auth_forgot_password">Forgot Password?</string>
+    <string name="auth_forgot_password_desc">Enter your registered email to receive a password reset link.</string>
+    <string name="auth_no_account">Don\'t have an account? Sign Up</string>
+    <string name="auth_already_have_account">Already have an account? Sign In</string>
+    <string name="auth_reset_link_sent">Password reset email sent. Please check your inbox.</string>
+    <string name="auth_remember_me">Remember Me</string>
+
+    <!-- Role Selection -->
+    <string name="role_select_title">Select Your Role</string>
+    <string name="role_select_subtitle">How will you be using TailorTwin?</string>
+    <string name="role_customer_title">Customer</string>
+    <string name="role_customer_desc">Capture contactless measurements via AI CameraX, browse tailored styles, and track your bespoke garment orders.</string>
+    <string name="role_tailor_title">Master Tailor</string>
+    <string name="role_tailor_desc">Manage clients, review AI body measurements, verify 2D pattern cuts &amp; fabric usage, and update order statuses.</string>
+
+    <!-- Validation Errors -->
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_password_too_short">Password must be at least 6 characters</string>
+    <string name="error_passwords_do_not_match">Passwords do not match</string>
+    <string name="error_invalid_phone">Please enter a valid 10-digit phone number</string>
+    <string name="error_role_required">Please select a role to continue</string>
+    <string name="error_auth_failed">Authentication failed. Please check your credentials.</string>
+    <string name="error_user_not_found">No account found with this email.</string>
+    <string name="error_email_already_exists">An account with this email already exists.</string>
+
+    <!-- Tailor Dashboard -->
+    <string name="tailor_dashboard_title">Tailor Studio</string>
+    <string name="tailor_welcome_greeting">Welcome, Master Tailor</string>
+    <string name="tailor_stats_total_orders">Active Orders</string>
+    <string name="tailor_stats_pending_verification">Pending Fit</string>
+    <string name="tailor_stats_in_sewing">In Sewing</string>
+    <string name="tailor_stats_completed">Delivered</string>
+    <string name="tailor_quick_actions">Quick Actions</string>
+    <string name="tailor_action_customer_orders">Manage Orders</string>
+    <string name="tailor_action_pattern_review">Pattern Review (PDF)</string>
+    <string name="tailor_action_measurement_approvals">Client Measurements</string>
+    <string name="tailor_action_fabric_estimation">Fabric Calculator</string>
+    <string name="tailor_recent_orders">Recent Customer Requests</string>
+
+    <!-- Customer Dashboard Placeholder & Coordination -->
+    <string name="customer_dashboard_title">Customer Hub</string>
+    <string name="customer_welcome_greeting">Welcome to TailorTwin</string>
+    <string name="customer_action_take_measurements">Start AI Body Scan</string>
+    <string name="customer_action_view_measurements">My Fit Profile</string>
+    <string name="customer_action_view_orders">Track My Orders</string>
+    <string name="customer_camera_integration_notice">CameraX module is being coordinated with Vaishnavi.</string>
+    
+    <!-- Legacy strings for initial template compatibility -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="lorem_ipsum">TailorTwin intelligent custom tailoring application.</string>
+</resources>

@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- User / Customer Head -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M24,18m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <!-- User Body / Shoulders -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M10,38 C10,30.3 16.3,26 24,26 C31.7,26 38,30.3 38,38 L10,38 Z" />
+</vector>
