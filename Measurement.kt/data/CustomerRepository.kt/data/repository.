@@ -1,0 +1,76 @@
+
+package com.tailortwins.viste.data.repository
+
+import com.google.firebase.firestore.FirebaseFirestore
+import com.tailortwins.viste.data.model.Customer
+
+class CustomerRepository {
+
+    private val db = FirebaseFirestore.getInstance()
+    private val customers = db.collection("customers")
+
+    fun addCustomer(
+        customer: Customer,
+        onResult: (Boolean, String) -> Unit
+    ) {
+        val id = customers.document().id
+        val newCustomer = customer.copy(customerId = id)
+
+        customers.document(id)
+            .set(newCustomer)
+            .addOnSuccessListener {
+                onResult(true, "Customer added successfully")
+            }
+            .addOnFailureListener {
+                onResult(false, it.message ?: "Unable to add customer")
+            }
+    }
+
+    fun getCustomers(
+        onResult: (List<Customer>?, String?) -> Unit
+    ) {
+        customers.get()
+            .addOnSuccessListener { snapshot ->
+                val list = snapshot.documents.mapNotNull {
+                    it.toObject(Customer::class.java)
+                }
+                onResult(list, null)
+            }
+            .addOnFailureListener {
+                onResult(null, it.message)
+            }
+    }
+
+    fun updateCustomer(
+        customer: Customer,
+        onResult: (Boolean, String) -> Unit
+    ) {
+        if (customer.customerId.isBlank()) {
+            onResult(false, "Customer ID is missing")
+            return
+        }
+
+        customers.document(customer.customerId)
+            .set(customer)
+            .addOnSuccessListener {
+                onResult(true, "Customer updated")
+            }
+            .addOnFailureListener {
+                onResult(false, it.message ?: "Update failed")
+            }
+    }
+
+    fun deleteCustomer(
+        customerId: String,
+        onResult: (Boolean, String) -> Unit
+    ) {
+        customers.document(customerId)
+            .delete()
+            .addOnSuccessListener {
+                onResult(true, "Customer deleted")
+            }
+            .addOnFailureListener {
+                onResult(false, it.message ?: "Delete failed")
+            }
+    }
+}
