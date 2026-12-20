@@ -1,0 +1,17 @@
+
+package com.tailortwins.viste.data.model
+
+data class Measurement(
+    val measurementId: String = "",
+    val customerId: String = "",
+    val garmentType: String = "",
+    val bust: Double = 0.0,
+    val waist: Double = 0.0,
+    val hip: Double = 0.0,
+    val shoulder: Double = 0.0,
+    val sleeveLength: Double = 0.0,
+    val armhole: Double = 0.0,
+    val garmentLength: Double = 0.0,
+    val notes: String = "",
+    val updatedAt: Long = System.currentTimeMillis()
+)
